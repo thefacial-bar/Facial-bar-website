@@ -88,7 +88,7 @@
   .rail-arrows button{width:56px; height:56px; border-radius:50%; border:1.5px solid rgba(41,38,37,.2); background:transparent; font-size:20px; display:grid; place-items:center; transition:background .15s ease, color .15s ease}
   .rail-arrows button:hover{background:var(--ink); color:var(--cream); border-color:var(--ink)}
   .swipe-hint{color:var(--soft); font-size:14px; margin-top:-8px; margin-bottom:16px}
-  .rail{display:flex; gap:14px; overflow-x:auto; scroll-snap-type:x mandatory; scroll-padding:0 20px; padding:6px 20px 14px; margin:0 -20px; scrollbar-width:none; -webkit-overflow-scrolling:touch}
+  .rail{display:flex; gap:14px; overflow-x:auto; overflow-y:hidden; scroll-snap-type:x mandatory; scroll-padding:0 20px; padding:6px 20px 14px; margin:0 -20px; scrollbar-width:none; -webkit-overflow-scrolling:touch}
   .rail::-webkit-scrollbar{display:none}
   .fcard{flex:0 0 272px; min-height:340px; border-radius:28px; padding:22px; display:flex; flex-direction:column; scroll-snap-align:start; background:#fff; border:1.5px solid var(--line); transition:transform .25s ease, box-shadow .25s ease}
   @media (hover:hover){ .fcard:hover{transform:translateY(-6px); box-shadow:0 16px 30px rgba(41,38,37,.12)} }
@@ -393,7 +393,6 @@
             <button class="btn btn-poppy" data-open-waitlist data-interest="Membership: Glow Starter">Join the Waitlist &rarr;</button>
           </div>
           <div class="tier" role="tabpanel" id="tier-plus" aria-labelledby="tab-plus">
-            <span class="badge">Most popular</span>
             <h3>Glow Plus</h3>
             <div class="price">$60<span>/mo</span></div>
             <ul><li>2 express facials / month</li><li>15% off retail products</li></ul>
@@ -434,7 +433,6 @@
         <div class="reveal">
           <span class="eyebrow">Why $35</span>
           <h2>Professional facials, minus the price tag and the pressure.</h2>
-          <p class="lede">A traditional facial in Utah runs about $130. Ours is $35 — not because we cut corners, but because we cut the fluff: the upsells, the padding, and the overhead that come with a traditional spa visit. Every protocol still uses real K-beauty technique and real product.</p>
         </div>
         <div class="venn reveal" aria-label="Market average $130 versus The Facial Bar $35">
           <div class="vc v1"><div><small>Market average</small><b>$130</b></div></div>
